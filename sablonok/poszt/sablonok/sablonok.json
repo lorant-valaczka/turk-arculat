@@ -1,0 +1,99 @@
+{
+  "_": "A sablonok mezői. max = karakter, szóközzel. kotelezo: üresen nem készül kép.",
+  "allashirdetes": {
+    "nev": "Álláshirdetés",
+    "markak": ["kert", "muhely"],
+    "mezok": {
+      "felirat": {"max": 24, "kotelezo": true, "megj": "pl. Munkatársat keresünk"},
+      "munkakor": {"max": 48, "kotelezo": true, "megj": "a munkakör neve, pont nélkül"},
+      "tenyek": {"lista": [2, 4], "cimke_max": 14, "ertek_max": 34, "kotelezo": true, "megj": "címke + érték párok; csak Laci által megerősített tény"},
+      "hivas": {"max": 22, "kotelezo": true, "megj": "pl. Hívj minket"},
+      "telefon": {"max": 18, "kotelezo": true, "megj": "+36 20 446 5640"}
+    },
+    "kepek": [0, 1],
+    "kep_felirat": 0
+  },
+  "igy-keszult": {
+    "nev": "Így készült",
+    "markak": ["kert", "muhely"],
+    "mezok": {
+      "felirat": {"max": 24, "kotelezo": true, "megj": "pl. Így készült"},
+      "cim": {"max": 56, "kotelezo": true, "megj": "egy mondat vagy a tárgy neve"},
+      "hely": {"max": 26, "kotelezo": false, "megj": "Debrecen és környéke; utca, név nem"}
+    },
+    "kepek": [2, 4],
+    "kep_felirat": 30
+  },
+  "uj-nev": {
+    "nev": "Új név, új jel",
+    "markak": ["kozos"],
+    "mezok": {
+      "felirat": {"max": 24, "kotelezo": true, "megj": "pl. Új név, új jel"},
+      "cim": {"max": 56, "kotelezo": true, "megj": "egy rövid mondat; a két nevet a négyzetek mondják"},
+      "mondat": {"max": 90, "kotelezo": false, "megj": "egy mondat a váltásról; az asztalos szó nem"},
+      "telefon": {"max": 18, "kotelezo": false, "megj": "+36 20 446 5640"}
+    },
+    "kepek": [0, 0],
+    "kep_felirat": 0
+  },
+  "kesz-munka": {
+    "nev": "Kész munka",
+    "markak": ["kert", "muhely"],
+    "mezok": {
+      "felirat": {"max": 24, "kotelezo": true, "megj": "pl. Kész munka"},
+      "cim": {"max": 56, "kotelezo": true, "megj": "egy mondat vagy a tárgy neve"},
+      "hely": {"max": 26, "kotelezo": false, "megj": "Debrecen és környéke; utca, név nem"}
+    },
+    "kepek": [1, 1],
+    "kep_felirat": 0
+  },
+  "elotte-kesz": {
+    "nev": "Előtte és kész",
+    "markak": ["kert", "muhely"],
+    "mezok": {
+      "felirat": {"max": 24, "kotelezo": true, "megj": "pl. Előtte és kész"},
+      "cim": {"max": 56, "kotelezo": true, "megj": "egy mondat a munkáról"},
+      "hely": {"max": 26, "kotelezo": false, "megj": "Debrecen és környéke; utca, név nem"}
+    },
+    "kepek": [2, 2],
+    "kep_felirat": 0
+  },
+  "szolgaltatas": {
+    "nev": "Szolgáltatás",
+    "markak": ["kert", "muhely"],
+    "mezok": {
+      "felirat": {"max": 24, "kotelezo": true, "megj": "pl. Kertgondozás"},
+      "cim": {"max": 48, "kotelezo": true, "megj": "egy mondat vagy a munka neve"},
+      "tetelek": {"sorok": [3, 6], "fotoval_max": 4, "ertek_max": 34, "kotelezo": true, "megj": "egy sor, egy munka; csak amit Laci vállal"},
+      "hivas": {"max": 22, "kotelezo": true, "megj": "pl. Hívj minket"},
+      "telefon": {"max": 18, "kotelezo": true, "megj": "+36 20 446 5640"}
+    },
+    "kepek": [0, 1],
+    "kep_felirat": 0
+  },
+  "szezon": {
+    "nev": "Szezon, szabad időpont",
+    "markak": ["kert", "muhely"],
+    "mezok": {
+      "felirat": {"max": 24, "kotelezo": true, "megj": "pl. Őszi munkák"},
+      "cim": {"max": 48, "kotelezo": true, "megj": "mit vállalunk most"},
+      "mikor": {"max": 34, "kotelezo": true, "megj": "meddig vagy mikor; csak Laci által megerősített időpont, különben [TBD: ...]"},
+      "hivas": {"max": 22, "kotelezo": true, "megj": "pl. Hívj minket"},
+      "telefon": {"max": 18, "kotelezo": true, "megj": "+36 20 446 5640"}
+    },
+    "kepek": [0, 1],
+    "kep_felirat": 0
+  },
+  "rovid-hir": {
+    "nev": "Rövid hír",
+    "markak": ["kert", "muhely"],
+    "mezok": {
+      "felirat": {"max": 24, "kotelezo": true, "megj": "pl. Rövid hír"},
+      "szoveg": {"max": 90, "kotelezo": true, "megj": "egy-két rövid mondat"},
+      "telefon": {"max": 18, "kotelezo": false, "megj": "+36 20 446 5640"}
+    },
+    "kepek": [0, 0],
+    "kep_felirat": 0
+  },
+  "kisero": {"max": 400, "hashtag_max": 3}
+}

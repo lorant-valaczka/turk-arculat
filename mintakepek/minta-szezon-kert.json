@@ -1,0 +1,18 @@
+{
+  "sablon": "szezon",
+  "marka": "kert",
+  "mezok": {
+    "felirat": "Minta, nem poszt",
+    "cim": "Metszés, lombgyűjtés",
+    "mikor": "Minta: ide kerül az időpont",
+    "hivas": "Hívj minket",
+    "telefon": "+36 20 446 5640"
+  },
+  "kepek": [
+    {
+      "fajl": "kert-soveny.jpg",
+      "fokusz": "50% 50%",
+      "alt": "Sövényvágó a sövény mellett"
+    }
+  ]
+}

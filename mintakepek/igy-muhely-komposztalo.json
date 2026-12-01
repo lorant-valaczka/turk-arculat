@@ -1,0 +1,28 @@
+{
+  "sablon": "igy-keszult",
+  "marka": "muhely",
+  "mezok": {
+    "felirat": "Így készült",
+    "cim": "Komposztáló, a kertben összeállítva.",
+    "hely": "Debrecen és környéke"
+  },
+  "kepek": [
+    {
+      "fajl": "muhely-5-16.jpg",
+      "felirat": "Összeállítva",
+      "fokusz": "50% 50%"
+    },
+    {
+      "fajl": "muhely-5-23.jpg",
+      "felirat": "Pácolva, kész",
+      "fokusz": "32% 50%"
+    }
+  ],
+  "kisero": {
+    "szoveg": "Előbb összeállítottuk, utána lepácoltuk.\n\nHa te is szeretnél valamit fából a kertedbe, hívj minket: +36 20 446 5640",
+    "hashtag": [
+      "#türkműhely",
+      "#debrecen"
+    ]
+  }
+}

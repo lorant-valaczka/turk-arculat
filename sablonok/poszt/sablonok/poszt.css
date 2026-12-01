@@ -1,0 +1,72 @@
+/* Social posztok, 1080 × 1350. Az értékek a generált --p-* változókból és a tokens.css szerepeiből jönnek. */
+*{box-sizing:border-box;margin:0}
+html,body{width:1080px;height:1350px;overflow:hidden}
+.poszt{width:1080px;height:1350px;display:flex;flex-direction:column;background:var(--felulet);color:var(--szoveg-1);
+  font-family:var(--betu-szoveg);font-weight:var(--suly-szoveg);font-variation-settings:'ROND' var(--rond);font-size:var(--p-s);line-height:var(--p-s-lh);hyphens:manual}
+.cim{font-family:var(--betu-cim);font-weight:var(--p-cim-w);font-size:var(--p-cim-s);line-height:var(--p-cim-lh);letter-spacing:var(--p-cim-t);
+  color:var(--szoveg-1);text-wrap:balance;font-variation-settings:normal}
+.felirat{font-size:var(--p-s);line-height:var(--p-s-lh);font-weight:var(--suly-szoveg-kiemelt);color:var(--vezeto)}
+.kepsav{flex:1 1 0;min-height:var(--p-kep-min);position:relative;overflow:hidden;background:var(--felulet-2);border-bottom:var(--p-ter-1) solid var(--vezeto)}
+.kepsav img,.lepes img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.torzs{padding:var(--p-ter-12) var(--p-ter-24) var(--p-ter-12)}
+.tbd{color:var(--hiba);border-bottom:3px dashed var(--hiba)}
+
+/* álláshirdetés */
+.tenyek{margin-top:var(--p-ter-8);border-top:3px solid var(--vonal)}
+.teny{display:grid;grid-template-columns:var(--p-cimke) 1fr;align-items:baseline;border-bottom:3px solid var(--vonal);padding:var(--p-ter-2) 0}
+.suru .teny{padding:var(--p-ter-1) 0}
+.tenyek .teny:last-child{border-bottom:0;padding-bottom:0}
+.teny dt{font-size:var(--p-xs);line-height:var(--p-xs-lh);color:var(--szoveg-2)}
+.teny dd{font-size:var(--p-s);line-height:var(--p-s-lh);color:var(--szoveg-1)}
+.sav{background:var(--vezeto);color:var(--felulet);display:flex;justify-content:space-between;align-items:center;padding:var(--p-ter-12) var(--p-ter-24)}
+.sav .hivas{font-size:var(--p-xs);line-height:var(--p-xs-lh)}
+.sav .telefon{font-size:var(--p-l);line-height:var(--p-l-lh);font-weight:var(--suly-szoveg-kiemelt);white-space:nowrap}
+/* sötét Műhely: a világosbarna sávon Föld szöveg és logó */
+[data-mod="sotet"] .sav{color:var(--gomb-szoveg)}
+.logo{display:block;height:var(--p-logo)}
+/* fotó nélkül: a kép helyén a finom minta, szöveg nélkül */
+.mintas{flex:1 1 0;min-height:var(--p-minta-min);background-color:var(--felulet);background-size:var(--p-minta) var(--p-minta);background-position:0 0;border-bottom:var(--p-ter-1) solid var(--vezeto)}
+
+/* így készült: a képek teteje és alja soronként egy vonalon (subgrid) */
+.lepesek{flex:1 1 0;min-height:0;display:grid;column-gap:var(--p-ter-2);row-gap:0}
+.n2{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:minmax(0,1fr) auto}
+.n3{grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:minmax(0,1fr) auto}
+.n4{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:minmax(0,1fr) auto minmax(0,1fr) auto}
+.lepes{display:grid;grid-row:span 2;grid-template-rows:subgrid;min-height:0}
+.keret{position:relative;min-height:var(--p-lepes-min);overflow:hidden;border-bottom:var(--p-ter-1) solid var(--vezeto)}
+.lepes figcaption{display:grid;grid-template-columns:var(--p-szam) 1fr;padding:var(--p-ter-2) 0 0;font-size:var(--p-xs);line-height:var(--p-xs-lh)}
+.n3 figcaption{grid-template-columns:1fr;align-content:start}
+.n4 .lepes:nth-child(-n+2) figcaption{padding-bottom:var(--p-ter-2)}
+.lepes:first-child figcaption,.n4 .lepes:nth-child(3) figcaption{padding-left:var(--p-ter-24)}
+.lepes b{color:var(--vezeto);font-weight:var(--suly-szoveg-kiemelt)}
+.lab{display:flex;justify-content:space-between;align-items:center;margin-top:var(--p-ter-12);font-size:var(--p-xs);line-height:var(--p-xs-lh);color:var(--szoveg-2)}
+
+/* .uj: a felirat alatt egy térközlépcső, hogy az ékezetes nagybetű ne érjen hozzá */
+.uj .felirat{margin-bottom:var(--p-ter-1)}
+.uj .mintas{min-height:var(--p-minta-min-uj)}
+
+/* szolgáltatás, szezon */
+.tetelek{list-style:none;padding:0;margin-top:var(--p-ter-8);border-top:3px solid var(--vonal)}
+.tetel{border-bottom:3px solid var(--vonal);padding:var(--p-ter-1) 0;color:var(--szoveg-1)}
+.tetelek .tetel:last-child{border-bottom:0;padding-bottom:0}
+.mikor{margin-top:var(--p-ter-2);font-size:var(--p-l);line-height:var(--p-l-lh);color:var(--szoveg-2)}
+
+/* előtte és kész: két fekvő kép egymás alatt, az állapot neve tömör mezőben */
+.par{flex:1 1 0;min-height:0;display:grid;grid-template-rows:repeat(2,minmax(var(--p-par-min),1fr));row-gap:var(--p-ter-1)}
+.allapot{position:relative;overflow:hidden;background:var(--felulet-2)}
+.allapot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.allapot figcaption{position:absolute;left:0;bottom:0;padding:var(--p-ter-1) var(--p-ter-8) var(--p-ter-1) var(--p-ter-24);background:var(--vezeto);
+  color:var(--felulet);font-size:var(--p-s);line-height:var(--p-s-lh);font-weight:var(--suly-szoveg-kiemelt)}
+[data-mod="sotet"] .allapot figcaption{color:var(--gomb-szoveg)}
+.par .allapot:last-child{border-bottom:var(--p-ter-1) solid var(--vezeto)}
+
+/* rövid hír: egyszínű felület */
+.hir{flex:1;display:flex;flex-direction:column;justify-content:space-between;padding:var(--p-ter-24);border-top:var(--p-ter-1) solid var(--vezeto)}
+.hir .cim{margin-top:var(--p-ter-2)}
+
+/* új név: a két márka négyzetes logóhordozója egymás mellett, alatta a szöveg */
+.negyzetek{display:grid;grid-template-columns:1fr 1fr}
+.negyzetek img{display:block;width:100%;height:auto}
+.negyzetek+.hir{border-top:0;padding:var(--p-ter-12) var(--p-ter-24) var(--p-ter-24)}
+.mondat{margin-top:var(--p-ter-3);color:var(--szoveg-2);text-wrap:balance}
+.hir .telefon{font-weight:var(--suly-szoveg-kiemelt);font-size:var(--p-l);line-height:var(--p-l-lh)}

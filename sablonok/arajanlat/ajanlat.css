@@ -1,0 +1,43 @@
+/* Árajánlat, A4. Színek és betűk a tokens.css-ből; a méretek a brandbook 8.5 és a nyomtatványskála szerint. */
+@page{size:A4;margin:13mm 20mm 13mm;
+  @bottom-left{font:400 7.5pt/1 Allo,Arial,sans-serif;color:#594433}
+  @bottom-right{font:400 7.5pt/1 Allo,Arial,sans-serif;color:#594433}}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{font:400 var(--tp-body)/1.45 var(--betu-szoveg);font-variation-settings:'ROND' var(--rond);color:var(--szoveg-1);background:#fff}
+header{display:flex;justify-content:space-between;align-items:flex-start;padding-bottom:4.5mm;border-bottom:.35mm solid var(--vonal)}
+.logo svg{display:block;width:var(--logo);height:auto}
+address{font-style:normal;text-align:right;font-size:var(--tp-small);line-height:1.5;color:var(--szoveg-2)}
+address .nev{font:360 var(--tp-body)/1.35 var(--betu-cim);color:var(--szoveg-1)}
+address .tel{color:var(--szoveg-1)}
+h1{font:var(--suly-cim) var(--tp-h1)/1.1 var(--betu-cim);margin-top:6.5mm}
+.targy{font-size:var(--tp-lead);line-height:1.4;color:var(--szoveg-2);margin-top:1.2mm}
+.adat{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6mm;margin-top:5mm;font-size:var(--tp-small);line-height:1.5}
+.adat dl{display:grid;grid-template-columns:auto 1fr;column-gap:4mm}
+.adat dt{font-weight:400;color:var(--szoveg-2)}
+b,th,dt{font-weight:var(--suly-szoveg-kiemelt)}
+.adat b,th{display:block;font-size:var(--tp-label);line-height:1.5;color:var(--vezeto)}
+.er{font-weight:var(--suly-szoveg-kiemelt)}
+.bev{margin-top:5mm;text-wrap:pretty}
+table{width:100%;border-collapse:collapse;margin-top:5mm}
+th{display:table-cell;text-align:left;padding:0 0 1.6mm;border-bottom:.5mm solid var(--vezeto)}
+td{padding:1mm 0;vertical-align:top;border-bottom:.2mm solid var(--vonal);line-height:1.4}
+tr{break-inside:avoid}
+.sz{width:8mm;color:var(--szoveg-2)}
+.le{color:var(--szoveg-2);font-size:var(--tp-small);line-height:1.35;text-wrap:pretty}
+.ar{width:34mm;text-align:right;white-space:nowrap;font-feature-settings:'tnum'}
+.ossz{break-inside:avoid;margin-top:3mm;text-align:right}
+.ossz div{display:inline-flex;gap:6mm;align-items:baseline;font-weight:var(--suly-szoveg-kiemelt)}
+.ossz span{font-size:var(--tp-lead)}
+.ossz strong{font-weight:var(--suly-szoveg-kiemelt);font-size:var(--tp-h2);color:var(--vezeto);font-feature-settings:'tnum'}
+.ossz p{font-size:var(--tp-small);color:var(--szoveg-2);margin-top:.6mm}
+.fel{margin-top:4.5mm}
+h2{font:375 var(--tp-h3)/1.25 var(--betu-cim);break-after:avoid;margin-bottom:1.2mm}
+.f{display:grid;grid-template-columns:34mm 1fr;break-inside:avoid;font-size:var(--tp-small);line-height:1.45;padding:.2mm 0}
+dd{text-wrap:pretty}
+.alair{break-inside:avoid;break-before:avoid;display:grid;grid-template-columns:1fr 1fr;gap:20mm;margin-top:12mm;font-size:var(--tp-small);color:var(--szoveg-2)}
+.alair div{border-top:.25mm solid var(--szoveg-3);padding-top:1.4mm}
+.tbd{color:var(--hiba)}
+.proba{float:right;margin-top:7.5mm;padding:.6mm 2.4mm;font-size:var(--tp-small);color:var(--hiba);border:.25mm solid var(--hiba);border-radius:1mm}
+@media screen{body{background:var(--szin-kavics)}main{width:210mm;min-height:297mm;margin:8mm auto;padding:13mm 20mm;background:#fff}}
+@media screen and (max-width:820px){main{width:auto;margin:0;padding:6mm}.logo svg{width:calc(var(--logo)*.75)}.adat{grid-template-columns:1fr}.f{grid-template-columns:26mm 1fr}}

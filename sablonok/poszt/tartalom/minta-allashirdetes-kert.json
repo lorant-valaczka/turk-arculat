@@ -1,0 +1,25 @@
+{
+  "sablon": "allashirdetes",
+  "marka": "kert",
+  "mezok": {
+    "felirat": "Minta, nem hirdetés",
+    "munkakor": "Kertgondozó",
+    "tenyek": [
+      [
+        "Hol",
+        "Debrecen és környéke"
+      ],
+      [
+        "Munkaviszony",
+        "Minta: ide kerül a munkaviszony"
+      ],
+      [
+        "Bér",
+        "Minta: ide kerül a bér"
+      ]
+    ],
+    "hivas": "Hívj minket",
+    "telefon": "+36 20 446 5640"
+  },
+  "kepek": []
+}

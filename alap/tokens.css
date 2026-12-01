@@ -1,0 +1,167 @@
+/* Generálta: build.py a tokens-vazlat.json-ból. Kézzel ne szerkeszd. Verzió: 0.21 vázlat, 2026-11-28 */
+/* Mód és márka a felület gyökerén: data-marka="kert|muhely", data-mod="sotet" (csak a Műhelyre; honlapon és poszton mindig, nyomtatványon soha). */
+@font-face{font-family:'Aleo';font-style:normal;font-weight:100 900;font-display:block;src:url(fonts/Aleo-wght.ttf) format('truetype')}
+@font-face{font-family:'Aleo';font-style:italic;font-weight:100 900;font-display:block;src:url(fonts/Aleo-Italic-wght.ttf) format('truetype')}
+@font-face{font-family:'Aleo tartalék';src:local('Georgia');size-adjust:105.3%}
+@font-face{font-family:'Allo';font-style:normal;font-weight:100 900;font-display:block;src:url(fonts/AlloVariable.woff2) format('woff2')}
+@font-face{font-family:'Allo tartalék';src:local('Arial');size-adjust:105.3%}
+:root{
+  /* primitívek */
+  --semleges-0:#F7F3EA;
+  --semleges-50:#EFE8DA;
+  --semleges-100:#DDD4C3;
+  --semleges-200:#C5B8A7;
+  --semleges-300:#AD9B89;
+  --semleges-400:#937F6D;
+  --semleges-500:#786452;
+  --semleges-600:#594433;
+  --semleges-900:#231912;
+  --zold-50:#EDF6EE;
+  --zold-100:#CEE5D2;
+  --zold-200:#A4CDAB;
+  --zold-300:#78B685;
+  --zold-400:#5A9A68;
+  --zold-500:#3F7F4F;
+  --zold-600:#236436;
+  --zold-700:#134924;
+  --zold-800:#0C2E16;
+  --zold-900:#041608;
+  --barna-50:#FAF1EC;
+  --barna-100:#EFD9CC;
+  --barna-200:#DFB8A1;
+  --barna-300:#CB9879;
+  --barna-400:#B57955;
+  --barna-500:#9C5C33;
+  --barna-600:#804318;
+  --barna-700:#5F2E09;
+  --barna-800:#3D1D06;
+  --barna-850:#281104;
+  --barna-900:#1E0D04;
+  --hiba-300:#DF7E82;
+  --hiba-500:#A51C34;
+  --kek-300:#5B92BF;
+  --kek-500:#2E6C9D;
+  /* nevesített színek */
+  --szin-papir:var(--semleges-0);
+  --szin-papir-2:var(--semleges-50);
+  --szin-kavics:var(--semleges-100);
+  --szin-kereg-vilagos:var(--semleges-500);
+  --szin-kereg:var(--semleges-600);
+  --szin-gesztenye:var(--barna-850);
+  --szin-fold:var(--semleges-900);
+  --szin-zold:var(--zold-600);
+  --szin-zold-sotet:var(--zold-700);
+  --szin-zold-vilagos:var(--zold-300);
+  --szin-barna:var(--barna-600);
+  --szin-barna-sotet:var(--barna-700);
+  --szin-barna-vilagos:var(--barna-300);
+  --szin-hiba:var(--hiba-500);
+  --szin-hiba-vilagos:var(--hiba-300);
+  --szin-link:var(--kek-500);
+  --szin-link-vilagos:var(--kek-300);
+  /* szerepek: világos mód, Kert */
+  --felulet:var(--semleges-0);
+  --felulet-2:var(--semleges-50);
+  --szoveg-1:var(--semleges-900);
+  --szoveg-2:var(--semleges-600);
+  --szoveg-3:var(--semleges-500);
+  --vonal:var(--semleges-100);
+  --vonal-mezo:var(--semleges-500);
+  --fokusz:var(--semleges-900);
+  --hiba:var(--hiba-500);
+  --felulet-sotet:var(--semleges-900);
+  --szoveg-sotet:var(--semleges-0);
+  --vezeto:var(--zold-600);
+  --vezeto-sotet:var(--zold-700);
+  --vezeto-vilagos:var(--zold-300);
+  --gomb:var(--zold-600);
+  --gomb-szoveg:var(--semleges-0);
+  --link:var(--kek-500);
+  --betu-cim:'Aleo','Aleo tartalék',Georgia,serif;
+  --betu-szoveg:'Allo','Allo tartalék',Arial,sans-serif;
+  --suly-cim:360;
+  --suly-szoveg:400;
+  --suly-szoveg-kiemelt:700;
+  --rond:50;
+  /* betűskála, web: címek h1–h6, szöveg xs–l */
+  --h1-s:48px;--h1-w:360;--h1-lh:1.05;--h1-t:-0.004em;
+  --h2-s:36px;--h2-w:365;--h2-lh:1.1;--h2-t:-0.004em;
+  --h3-s:28px;--h3-w:375;--h3-lh:1.18;--h3-t:-0.002em;
+  --h4-s:22px;--h4-w:400;--h4-lh:1.18;--h4-t:0.0em;
+  --h5-s:18px;--h5-w:480;--h5-lh:1.25;--h5-t:0.0em;
+  --h6-s:16px;--h6-w:580;--h6-lh:1.25;--h6-t:0.0em;
+  --xs-s:12px;--xs-lh:18px;
+  --s-s:14px;--s-lh:21px;
+  --m-s:16px;--m-lh:24px;
+  --l-s:18px;--l-lh:26px;
+  /* a brandbook lapjának saját nevei, a skálára képezve */
+  --t-display:var(--h1-s);--t-display-sk:var(--h1-lh);--t-display-w:var(--h1-w);--t-display-tr:var(--h1-t);
+  --t-h1:var(--h2-s);--t-h1-sk:var(--h2-lh);--t-h1-w:var(--h2-w);--t-h1-tr:var(--h2-t);
+  --t-h2:var(--h3-s);--t-h2-sk:var(--h3-lh);--t-h2-w:var(--h3-w);--t-h2-tr:var(--h3-t);
+  --t-h3:var(--h4-s);--t-h3-sk:var(--h4-lh);--t-h3-w:var(--h4-w);--t-h3-tr:var(--h4-t);
+  --t-lead:var(--l-s);--t-lead-sk:1.444;
+  --t-body:var(--m-s);--t-body-sk:1.5;
+  --t-small:var(--s-s);--t-small-sk:1.5;
+  --t-label:var(--s-s);--t-label-sk:1.5;
+  --tp-display:32pt;
+  --tp-h1:22pt;
+  --tp-h2:15pt;
+  --tp-h3:11.5pt;
+  --tp-lead:11pt;
+  --tp-body:9.5pt;
+  --tp-small:8pt;
+  --tp-label:7.5pt;
+  --ter-1:4px;
+  --ter-2:8px;
+  --ter-3:12px;
+  --ter-4:16px;
+  --ter-6:24px;
+  --ter-8:32px;
+  --ter-12:48px;
+  --ter-16:64px;
+  --ter-24:96px;
+  /* minta: a csempe éle képernyőn, ajánlott és legkisebb */
+  --minta-csempe:374px;--minta-csempe-min:291px;
+  /* mozgás */
+  --mozgas-gorbe:cubic-bezier(0.4,0,0.2,1);
+  --mozgas-gyors:200ms;
+  --mozgas-alap:500ms;
+  --mozgas-lassu:1380ms;
+}
+/* világos mód, Műhely */
+[data-marka="muhely"]{
+  --vezeto:var(--barna-600);
+  --vezeto-sotet:var(--barna-700);
+  --vezeto-vilagos:var(--barna-300);
+  --gomb:var(--barna-600);
+  --gomb-szoveg:var(--semleges-0);
+  --link:var(--kek-500);
+}
+/* sötét mód, Műhely: ugyanazok a szerepnevek, más értékek */
+[data-marka="muhely"][data-mod="sotet"]{
+  --felulet:var(--barna-850);
+  --felulet-2:var(--barna-800);
+  --szoveg-1:var(--semleges-0);
+  --szoveg-2:var(--semleges-200);
+  --szoveg-3:var(--semleges-300);
+  --vonal:var(--semleges-600);
+  --vonal-mezo:var(--semleges-400);
+  --fokusz:var(--semleges-0);
+  --hiba:var(--hiba-300);
+  --felulet-sotet:var(--barna-900);
+  --szoveg-sotet:var(--semleges-0);
+  --vezeto:var(--barna-300);
+  --vezeto-sotet:var(--zold-200);
+  --vezeto-vilagos:var(--barna-300);
+  --gomb:var(--zold-300);
+  --gomb-szoveg:var(--semleges-900);
+  --link:var(--kek-300);
+}
+@media (max-width:640px){:root{
+  --h1-s:28px;--h1-lh:1.18;--h1-t:-0.004em;
+  --h2-s:22px;--h2-lh:1.18;--h2-t:-0.004em;
+  --h3-s:18px;--h3-lh:1.25;--h3-t:0.0em;
+  --h4-s:16px;--h4-lh:1.25;--h4-t:0.0em;
+  --h5-s:16px;--h5-lh:1.25;--h5-t:0.0em;
+  --h6-s:16px;--h6-lh:1.25;--h6-t:0.0em;
+}}

@@ -1,0 +1,8 @@
+{
+ "tokenek": "../../alap/tokens-vazlat.json",
+ "stilus": "../../alap/tokens.css",
+ "logo": "../../alap/logocsomag/svg/logo",
+ "minta": "../../alap/minta",
+ "betuk": "../../alap/fonts",
+ "negyzet": "../../alap/negyzet"
+}

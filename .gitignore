@@ -1,0 +1,4 @@
+sablonok/*/ki/*
+!sablonok/*/ki/.gitkeep
+*.pdf.tmp
+__pycache__/

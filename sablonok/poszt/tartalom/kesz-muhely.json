@@ -1,0 +1,15 @@
+{
+  "sablon": "kesz-munka",
+  "marka": "muhely",
+  "mezok": {
+    "felirat": "Kész munka",
+    "cim": "Virágláda, a helyén.",
+    "hely": "Debrecen és környéke"
+  },
+  "kepek": [
+    {
+      "fajl": "muhely-3-39.jpg",
+      "fokusz": "50% 55%"
+    }
+  ]
+}

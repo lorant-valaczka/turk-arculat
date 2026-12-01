@@ -1,0 +1,19 @@
+{
+  "sablon": "szolgaltatas",
+  "marka": "kert",
+  "mezok": {
+    "felirat": "Kertgondozás",
+    "cim": "Alkalmi munkák a kertedben",
+    "tetelek": [
+      "Fűnyírás és gyepszellőztetés",
+      "Sövényvágás és metszés",
+      "Ágyásgondozás és gyomlálás",
+      "Mulcsolás",
+      "Tápanyag-utánpótlás",
+      "Lombgyűjtés"
+    ],
+    "hivas": "Hívj minket",
+    "telefon": "+36 20 446 5640"
+  },
+  "kepek": []
+}

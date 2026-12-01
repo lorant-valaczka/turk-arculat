@@ -1,0 +1,1198 @@
+{
+ "meta": {
+  "verzio": "0.21 vázlat",
+  "datum": "2026-11-28"
+ },
+ "szin": {
+  "skala": {
+   "semleges": {
+    "0": {
+     "$value": "#F7F3EA",
+     "nev": "Papír"
+    },
+    "50": {
+     "$value": "#EFE8DA",
+     "nev": "Papír-2"
+    },
+    "100": {
+     "$value": "#DDD4C3",
+     "nev": "Kavics"
+    },
+    "200": {
+     "oklch": [
+      0.79,
+      0.028,
+      75
+     ]
+    },
+    "300": {
+     "oklch": [
+      0.7,
+      0.033,
+      68
+     ]
+    },
+    "400": {
+     "oklch": [
+      0.61,
+      0.036,
+      65
+     ]
+    },
+    "500": {
+     "$value": "#786452",
+     "nev": "Kéreg-világos"
+    },
+    "600": {
+     "$value": "#594433",
+     "nev": "Kéreg"
+    },
+    "900": {
+     "$value": "#231912",
+     "nev": "Föld"
+    }
+   },
+   "zold": {
+    "50": {
+     "oklch": [
+      0.965,
+      0.015,
+      150
+     ]
+    },
+    "100": {
+     "oklch": [
+      0.9,
+      0.035,
+      150
+     ]
+    },
+    "200": {
+     "oklch": [
+      0.81,
+      0.065,
+      150
+     ]
+    },
+    "300": {
+     "oklch": [
+      0.72,
+      0.095,
+      150
+     ]
+    },
+    "400": {
+     "oklch": [
+      0.63,
+      0.1,
+      150
+     ]
+    },
+    "500": {
+     "oklch": [
+      0.54,
+      0.1,
+      150
+     ]
+    },
+    "600": {
+     "oklch": [
+      0.45,
+      0.1,
+      150
+     ]
+    },
+    "700": {
+     "oklch": [
+      0.36,
+      0.085,
+      150
+     ]
+    },
+    "800": {
+     "oklch": [
+      0.27,
+      0.06,
+      150
+     ]
+    },
+    "900": {
+     "oklch": [
+      0.18,
+      0.04,
+      150
+     ]
+    }
+   },
+   "barna": {
+    "50": {
+     "oklch": [
+      0.965,
+      0.012,
+      52
+     ]
+    },
+    "100": {
+     "oklch": [
+      0.9,
+      0.03,
+      52
+     ]
+    },
+    "200": {
+     "oklch": [
+      0.81,
+      0.055,
+      52
+     ]
+    },
+    "300": {
+     "oklch": [
+      0.72,
+      0.075,
+      52
+     ]
+    },
+    "400": {
+     "oklch": [
+      0.63,
+      0.09,
+      52
+     ]
+    },
+    "500": {
+     "oklch": [
+      0.54,
+      0.1,
+      52
+     ]
+    },
+    "600": {
+     "oklch": [
+      0.45,
+      0.1,
+      52
+     ]
+    },
+    "700": {
+     "oklch": [
+      0.36,
+      0.085,
+      52
+     ]
+    },
+    "800": {
+     "oklch": [
+      0.27,
+      0.06,
+      52
+     ]
+    },
+    "850": {
+     "oklch": [
+      0.21,
+      0.045,
+      52
+     ]
+    },
+    "900": {
+     "oklch": [
+      0.18,
+      0.035,
+      52
+     ]
+    }
+   },
+   "hiba": {
+    "300": {
+     "oklch": [
+      0.7,
+      0.12,
+      18
+     ]
+    },
+    "500": {
+     "oklch": [
+      0.47,
+      0.17,
+      18
+     ]
+    }
+   },
+   "kek": {
+    "300": {
+     "oklch": [
+      0.64,
+      0.09,
+      245
+     ]
+    },
+    "500": {
+     "oklch": [
+      0.515,
+      0.1,
+      245
+     ]
+    }
+   }
+  },
+  "alap": {
+   "papir": {
+    "ref": "szin.skala.semleges.0",
+    "nev": "Papír"
+   },
+   "papir-2": {
+    "ref": "szin.skala.semleges.50",
+    "nev": "Papír-2"
+   },
+   "kavics": {
+    "ref": "szin.skala.semleges.100",
+    "nev": "Kavics"
+   },
+   "kereg-vilagos": {
+    "ref": "szin.skala.semleges.500",
+    "nev": "Kéreg-világos"
+   },
+   "kereg": {
+    "ref": "szin.skala.semleges.600",
+    "nev": "Kéreg"
+   },
+   "gesztenye": {
+    "ref": "szin.skala.barna.850",
+    "nev": "Gesztenye"
+   },
+   "fold": {
+    "ref": "szin.skala.semleges.900",
+    "nev": "Föld"
+   }
+  },
+  "marka": {
+   "zold": {
+    "ref": "szin.skala.zold.600",
+    "nev": "Zöld"
+   },
+   "zold-sotet": {
+    "ref": "szin.skala.zold.700",
+    "nev": "Zöld-sötét"
+   },
+   "zold-vilagos": {
+    "ref": "szin.skala.zold.300",
+    "nev": "Zöld-világos"
+   },
+   "barna": {
+    "ref": "szin.skala.barna.600",
+    "nev": "Barna"
+   },
+   "barna-sotet": {
+    "ref": "szin.skala.barna.700",
+    "nev": "Barna-sötét"
+   },
+   "barna-vilagos": {
+    "ref": "szin.skala.barna.300",
+    "nev": "Barna-világos"
+   }
+  },
+  "jelzes": {
+   "hiba": {
+    "ref": "szin.skala.hiba.500",
+    "nev": "Hiba"
+   },
+   "hiba-vilagos": {
+    "ref": "szin.skala.hiba.300",
+    "nev": "Hiba-világos"
+   },
+   "link": {
+    "ref": "szin.skala.kek.500",
+    "nev": "Link"
+   },
+   "link-vilagos": {
+    "ref": "szin.skala.kek.300",
+    "nev": "Link-világos"
+   }
+  },
+  "nyomtat": {
+   "profilok": {
+    "fenyes": {
+     "nev": "Coated FOGRA39",
+     "papir": "fényes vagy selyemfényű mázolt papír"
+    },
+    "matt": {
+     "nev": "Uncoated FOGRA29",
+     "papir": "matt, mázolatlan (ofszet) papír"
+    }
+   },
+   "szinek": {
+    "zold": {
+     "fenyes": [
+      90,
+      35,
+      100,
+      30
+     ],
+     "matt": [
+      100,
+      41,
+      96,
+      36
+     ],
+     "lab": [
+      37.4,
+      -30.0,
+      19.7
+     ]
+    },
+    "barna": {
+     "fenyes": [
+      32,
+      74,
+      100,
+      42
+     ],
+     "matt": [
+      45,
+      82,
+      93,
+      47
+     ],
+     "lab": [
+      35.8,
+      24.5,
+      36.7
+     ]
+    },
+    "fold": {
+     "fenyes": [
+      83,
+      77,
+      63,
+      96
+     ],
+     "matt": [
+      98,
+      70,
+      44,
+      88
+     ],
+     "lab": [
+      9.9,
+      4.2,
+      6.6
+     ]
+    },
+    "kereg": {
+     "fenyes": [
+      46,
+      59,
+      73,
+      61
+     ],
+     "matt": [
+      80,
+      79,
+      62,
+      73
+     ],
+     "lab": [
+      30.8,
+      7.4,
+      14.0
+     ]
+    },
+    "kereg-vilagos": {
+     "fenyes": [
+      42,
+      48,
+      59,
+      40
+     ],
+     "matt": [
+      46,
+      63,
+      85,
+      35
+     ],
+     "lab": [
+      44.0,
+      6.1,
+      13.4
+     ]
+    },
+    "papir": {
+     "fenyes": [
+      4,
+      4,
+      10,
+      0
+     ],
+     "matt": [
+      4,
+      4,
+      8,
+      0
+     ],
+     "lab": [
+      96.0,
+      0.2,
+      4.9
+     ]
+    }
+   },
+   "pantone": "[TBD] – a Lab-érték alapján a nyomdával, nyomtatott Pantone-skálán választandó",
+   "himzocerna": "[TBD] – a hímző cérnaskáláján, a hímzett mintán választandó",
+   "apro_szoveg": {
+    "$value": "12 pt alatt a Föld helyett 100% K"
+   },
+   "papir_szin": {
+    "$value": "[TBD]"
+   }
+  }
+ },
+ "szerep": {
+  "vilagos": {
+   "kozos": {
+    "felulet": {
+     "ref": "szin.skala.semleges.0",
+     "nev": "Felület"
+    },
+    "felulet-2": {
+     "ref": "szin.skala.semleges.50",
+     "nev": "Felület, csendes"
+    },
+    "szoveg-1": {
+     "ref": "szin.skala.semleges.900",
+     "nev": "Szöveg, elsődleges"
+    },
+    "szoveg-2": {
+     "ref": "szin.skala.semleges.600",
+     "nev": "Szöveg, másodlagos"
+    },
+    "szoveg-3": {
+     "ref": "szin.skala.semleges.500",
+     "nev": "Szöveg, harmadlagos"
+    },
+    "vonal": {
+     "ref": "szin.skala.semleges.100",
+     "nev": "Vonal, dísz"
+    },
+    "vonal-mezo": {
+     "ref": "szin.skala.semleges.500",
+     "nev": "Vonal, mezőkeret"
+    },
+    "fokusz": {
+     "ref": "szin.skala.semleges.900",
+     "nev": "Fókuszgyűrű"
+    },
+    "hiba": {
+     "ref": "szin.skala.hiba.500",
+     "nev": "Hiba"
+    },
+    "felulet-sotet": {
+     "ref": "szin.skala.semleges.900",
+     "nev": "Sötét sáv"
+    },
+    "szoveg-sotet": {
+     "ref": "szin.skala.semleges.0",
+     "nev": "Szöveg a sötét sávon"
+    }
+   },
+   "kert": {
+    "vezeto": {
+     "ref": "szin.skala.zold.600",
+     "nev": "Vezető szín"
+    },
+    "vezeto-sotet": {
+     "ref": "szin.skala.zold.700",
+     "nev": "Vezető, lenyomva"
+    },
+    "vezeto-vilagos": {
+     "ref": "szin.skala.zold.300",
+     "nev": "Vezető a sötét sávon"
+    },
+    "gomb": {
+     "ref": "szin.skala.zold.600",
+     "nev": "Gomb"
+    },
+    "gomb-szoveg": {
+     "ref": "szin.skala.semleges.0",
+     "nev": "Felirat a gombon"
+    },
+    "link": {
+     "ref": "szin.skala.kek.500",
+     "nev": "Link"
+    }
+   },
+   "muhely": {
+    "vezeto": {
+     "ref": "szin.skala.barna.600",
+     "nev": "Vezető szín"
+    },
+    "vezeto-sotet": {
+     "ref": "szin.skala.barna.700",
+     "nev": "Vezető, lenyomva"
+    },
+    "vezeto-vilagos": {
+     "ref": "szin.skala.barna.300",
+     "nev": "Vezető a sötét sávon"
+    },
+    "gomb": {
+     "ref": "szin.skala.barna.600",
+     "nev": "Gomb"
+    },
+    "gomb-szoveg": {
+     "ref": "szin.skala.semleges.0",
+     "nev": "Felirat a gombon"
+    },
+    "link": {
+     "ref": "szin.skala.kek.500",
+     "nev": "Link"
+    }
+   }
+  },
+  "sotet": {
+   "kozos": {
+    "felulet": {
+     "ref": "szin.skala.barna.850",
+     "nev": "Felület"
+    },
+    "felulet-2": {
+     "ref": "szin.skala.barna.800",
+     "nev": "Felület, emelt"
+    },
+    "szoveg-1": {
+     "ref": "szin.skala.semleges.0",
+     "nev": "Szöveg, elsődleges"
+    },
+    "szoveg-2": {
+     "ref": "szin.skala.semleges.200",
+     "nev": "Szöveg, másodlagos"
+    },
+    "szoveg-3": {
+     "ref": "szin.skala.semleges.300",
+     "nev": "Szöveg, harmadlagos"
+    },
+    "vonal": {
+     "ref": "szin.skala.semleges.600",
+     "nev": "Vonal, dísz"
+    },
+    "vonal-mezo": {
+     "ref": "szin.skala.semleges.400",
+     "nev": "Vonal, mezőkeret"
+    },
+    "fokusz": {
+     "ref": "szin.skala.semleges.0",
+     "nev": "Fókuszgyűrű"
+    },
+    "hiba": {
+     "ref": "szin.skala.hiba.300",
+     "nev": "Hiba"
+    },
+    "felulet-sotet": {
+     "ref": "szin.skala.barna.900",
+     "nev": "Sötét sáv"
+    },
+    "szoveg-sotet": {
+     "ref": "szin.skala.semleges.0",
+     "nev": "Szöveg a sötét sávon"
+    }
+   },
+   "muhely": {
+    "vezeto": {
+     "ref": "szin.skala.barna.300",
+     "nev": "Vezető szín"
+    },
+    "vezeto-sotet": {
+     "ref": "szin.skala.zold.200",
+     "nev": "Vezető, lenyomva"
+    },
+    "vezeto-vilagos": {
+     "ref": "szin.skala.barna.300",
+     "nev": "Vezető a sötét sávon"
+    },
+    "gomb": {
+     "ref": "szin.skala.zold.300",
+     "nev": "Gomb"
+    },
+    "gomb-szoveg": {
+     "ref": "szin.skala.semleges.900",
+     "nev": "Felirat a gombon"
+    },
+    "link": {
+     "ref": "szin.skala.kek.300",
+     "nev": "Link"
+    }
+   }
+  }
+ },
+ "kontraszt": {
+  "kornyezet": [
+   [
+    "Kert · világos",
+    "vilagos",
+    "kert"
+   ],
+   [
+    "Műhely · világos",
+    "vilagos",
+    "muhely"
+   ],
+   [
+    "Műhely · sötét",
+    "sotet",
+    "muhely"
+   ]
+  ],
+  "parok": [
+   [
+    "Elsődleges szöveg",
+    "szoveg-1",
+    "felulet",
+    4.5,
+    "törzsszöveg, címek"
+   ],
+   [
+    "Másodlagos szöveg",
+    "szoveg-2",
+    "felulet",
+    4.5,
+    "leíró, alcím"
+   ],
+   [
+    "Harmadlagos szöveg",
+    "szoveg-3",
+    "felulet",
+    4.5,
+    "képaláírás, címke"
+   ],
+   [
+    "Elsődleges szöveg, csendes",
+    "szoveg-1",
+    "felulet-2",
+    4.5,
+    "csendes, emelt szakasz"
+   ],
+   [
+    "Másodlagos szöveg, csendes",
+    "szoveg-2",
+    "felulet-2",
+    4.5,
+    "csendes, emelt szakasz"
+   ],
+   [
+    "Harmadlagos szöveg, csendes",
+    "szoveg-3",
+    "felulet-2",
+    4.5,
+    "képaláírás csendes szakaszban"
+   ],
+   [
+    "Vezető szín mint szöveg",
+    "vezeto",
+    "felulet",
+    4.5,
+    "leíró, kapcsoló"
+   ],
+   [
+    "Link",
+    "link",
+    "felulet",
+    4.5,
+    "link a szövegben"
+   ],
+   [
+    "Link a szöveg mellett",
+    "link",
+    "szoveg-1",
+    3.0,
+    "aláhúzás nélkül a szövegtől 3 : 1 kell (WCAG 1.4.1)"
+   ],
+   [
+    "Link csendes szakaszban",
+    "link",
+    "felulet-2",
+    4.5,
+    "link az idézetben"
+   ],
+   [
+    "A jel",
+    "vezeto",
+    "felulet",
+    3.0,
+    "a jel a felületen"
+   ],
+   [
+    "Felirat a gombon",
+    "gomb-szoveg",
+    "gomb",
+    4.5,
+    "gomb, a kapcsoló aktív állása"
+   ],
+   [
+    "Felirat a lenyomott gombon",
+    "gomb-szoveg",
+    "vezeto-sotet",
+    4.5,
+    "gomb, lenyomva"
+   ],
+   [
+    "Mezőkeret",
+    "vonal-mezo",
+    "felulet",
+    3.0,
+    "űrlapmező, kapcsoló"
+   ],
+   [
+    "Fókuszgyűrű",
+    "fokusz",
+    "felulet",
+    3.0,
+    "billentyűs fókusz"
+   ],
+   [
+    "Hibaüzenet",
+    "hiba",
+    "felulet",
+    4.5,
+    "hibás mező, üzenet"
+   ],
+   [
+    "Szöveg a sötét sávon",
+    "szoveg-sotet",
+    "felulet-sotet",
+    4.5,
+    "lábléc"
+   ],
+   [
+    "Jel, link a sötét sávon",
+    "vezeto-vilagos",
+    "felulet-sotet",
+    4.5,
+    "lábléc, avatar"
+   ],
+   [
+    "Hajszálvonal",
+    "vonal",
+    "felulet",
+    0,
+    "dísz, elválasztó"
+   ]
+  ],
+  "tilos": [
+   [
+    "Zöld a Földön",
+    "szin.marka.zold",
+    "szin.alap.fold",
+    3.0,
+    "a sötét sávon a világos pár áll"
+   ],
+   [
+    "Barna a Földön",
+    "szin.marka.barna",
+    "szin.alap.fold",
+    3.0,
+    "a sötét sávon a világos pár áll"
+   ],
+   [
+    "Barna 600 a sötét Műhely felületén",
+    "szin.skala.barna.600",
+    "szin.alap.gesztenye",
+    3.0,
+    "sötét módban a vezető szín a barna 300"
+   ]
+  ]
+ },
+ "betu": {
+  "csalad": {
+   "cim": {
+    "nev": "Aleo",
+    "szerep": "címek, a márkanév szedése, kiemelt mondat",
+    "licenc": "SIL Open Font License 1.1 (fonts/OFL-Aleo.txt); fenntartott betűnév nincs",
+    "x_magassag": 0.507,
+    "verzal": 0.737,
+    "tartalek": {
+     "web": {
+      "csalad": "Georgia",
+      "meret_szorzo": 1.053
+     },
+     "email": {
+      "csalad": "Georgia",
+      "meret_szorzo": 1.053
+     },
+     "iroda": {
+      "csalad": "Aleo (telepítve); ha nincs: Georgia"
+     },
+     "google": {
+      "csalad": "Aleo (a Google Fonts része)"
+     }
+    },
+    "soha": [
+     "törzsszöveg",
+     "gomb és űrlapcímke",
+     "táblázat, ár, telefonszám",
+     "verzál szedés",
+     "16 px alatt (a H6 a legkisebb)"
+    ]
+   },
+   "szoveg": {
+    "nev": "Allo",
+    "szerep": "törzsszöveg, felület (gomb, menü, űrlap), adatok, telefonszám",
+    "licenc": "SIL Open Font License 1.1 (fonts/OFL-Allo.txt; az Inter szerzőit is megnevezi); fenntartott betűnév nincs",
+    "x_magassag": 0.546,
+    "verzal": 0.728,
+    "tartalek": {
+     "web": {
+      "csalad": "Arial",
+      "meret_szorzo": 1.053
+     },
+     "email": {
+      "csalad": "Arial",
+      "meret_szorzo": 1.053
+     },
+     "iroda": {
+      "csalad": "Allo (telepítve); ha nincs: Arial"
+     },
+     "google": {
+      "csalad": "Inter"
+     }
+    }
+   }
+  },
+  "suly": {
+   "cim": {
+    "$value": 360
+   },
+   "szoveg": {
+    "$value": 400
+   },
+   "szoveg-kiemelt": {
+    "$value": 700
+   }
+  },
+  "tengely": {
+   "ROND": {
+    "$value": 50
+   },
+   "opsz": {
+    "$value": "auto"
+   }
+  },
+  "skala": {
+   "web": {
+    "cimek": {
+     "h1": {
+      "csalad": "cim",
+      "asztali_px": 48,
+      "mobil_px": 28,
+      "suly": 360,
+      "sorkoz": 1.05,
+      "mobil_sorkoz": 1.18,
+      "betukoz_ezred_em": -4,
+      "mobil_betukoz_ezred_em": -4
+     },
+     "h2": {
+      "csalad": "cim",
+      "asztali_px": 36,
+      "mobil_px": 22,
+      "suly": 365,
+      "sorkoz": 1.1,
+      "mobil_sorkoz": 1.18,
+      "betukoz_ezred_em": -4,
+      "mobil_betukoz_ezred_em": -4
+     },
+     "h3": {
+      "csalad": "cim",
+      "asztali_px": 28,
+      "mobil_px": 18,
+      "suly": 375,
+      "sorkoz": 1.18,
+      "mobil_sorkoz": 1.25,
+      "betukoz_ezred_em": -2,
+      "mobil_betukoz_ezred_em": 0
+     },
+     "h4": {
+      "csalad": "cim",
+      "asztali_px": 22,
+      "mobil_px": 16,
+      "suly": 400,
+      "sorkoz": 1.18,
+      "mobil_sorkoz": 1.25,
+      "betukoz_ezred_em": 0,
+      "mobil_betukoz_ezred_em": 0
+     },
+     "h5": {
+      "csalad": "cim",
+      "asztali_px": 18,
+      "mobil_px": 16,
+      "suly": 480,
+      "sorkoz": 1.25,
+      "mobil_sorkoz": 1.25,
+      "betukoz_ezred_em": 0,
+      "mobil_betukoz_ezred_em": 0
+     },
+     "h6": {
+      "csalad": "cim",
+      "asztali_px": 16,
+      "mobil_px": 16,
+      "suly": 580,
+      "sorkoz": 1.25,
+      "mobil_sorkoz": 1.25,
+      "betukoz_ezred_em": 0,
+      "mobil_betukoz_ezred_em": 0
+     }
+    },
+    "szoveg": {
+     "xs": {
+      "csalad": "szoveg",
+      "px": 12,
+      "sorkoz_px": 18,
+      "suly": "szoveg",
+      "eros_suly": "szoveg-kiemelt"
+     },
+     "s": {
+      "csalad": "szoveg",
+      "px": 14,
+      "sorkoz_px": 21,
+      "suly": "szoveg",
+      "eros_suly": "szoveg-kiemelt"
+     },
+     "m": {
+      "csalad": "szoveg",
+      "px": 16,
+      "sorkoz_px": 24,
+      "suly": "szoveg",
+      "eros_suly": "szoveg-kiemelt"
+     },
+     "l": {
+      "csalad": "szoveg",
+      "px": 18,
+      "sorkoz_px": 26,
+      "suly": "szoveg",
+      "eros_suly": "szoveg-kiemelt"
+     }
+    },
+    "eros": "rendes 400 → erős 700 (két lépcső), minden szinten ugyanígy",
+    "mobil": "a címek mobil értékei a táblában; a szöveg mobilon nem változik"
+   },
+   "nyomtat": {
+    "egyseg": "pt",
+    "display": {
+     "csalad": "cim",
+     "suly": "cim",
+     "meret": 32,
+     "sorkoz": 1.05
+    },
+    "h1": {
+     "csalad": "cim",
+     "suly": "cim",
+     "meret": 22,
+     "sorkoz": 1.1
+    },
+    "h2": {
+     "csalad": "cim",
+     "suly": "cim",
+     "meret": 15,
+     "sorkoz": 1.15
+    },
+    "h3": {
+     "csalad": "cim",
+     "suly": "cim",
+     "meret": 11.5,
+     "sorkoz": 1.25
+    },
+    "lead": {
+     "csalad": "szoveg",
+     "suly": "szoveg",
+     "meret": 11,
+     "sorkoz": 1.4
+    },
+    "body": {
+     "csalad": "szoveg",
+     "suly": "szoveg",
+     "meret": 9.5,
+     "sorkoz": 1.45
+    },
+    "small": {
+     "csalad": "szoveg",
+     "suly": "szoveg",
+     "meret": 8,
+     "sorkoz": 1.4
+    },
+    "label": {
+     "csalad": "szoveg",
+     "suly": "szoveg-kiemelt",
+     "meret": 7.5,
+     "sorkoz": 1.3
+    }
+   },
+   "legkisebb": {
+    "web_px": 12,
+    "nyomtat_pt": 7,
+    "nyomtat_allapot": "nyitott"
+   }
+  }
+ },
+ "ter": {
+  "egyseg": {
+   "$value": 4,
+   "egyseg": "px"
+  },
+  "skala": {
+   "1": 4,
+   "2": 8,
+   "3": 12,
+   "4": 16,
+   "6": 24,
+   "8": 32,
+   "12": 48,
+   "16": 64,
+   "24": 96
+  },
+  "nyomtat_mm": {
+   "egyseg": 1
+  }
+ },
+ "jel": {
+  "meret_definicio": "a jel mérete a rajz szélessége, a védőtér és a forrásfájl üres széle nélkül",
+  "vedoter": {
+   "$value": 0.25
+  },
+  "min_kepernyo": {
+   "$value": 48,
+   "egyseg": "px"
+  },
+  "min_nyomtat": {
+   "$value": 20,
+   "egyseg": "mm"
+  },
+  "kicsi": {
+   "hasznalat": "48 px alatt (favicon, avatar), 20 mm alatti nyomtatás, hímzésen mindig (legalább 30 mm; a munkaruhán 38 mm)",
+   "polc_egyseg": 6.2,
+   "himzes_min": {
+    "$value": 30,
+    "egyseg": "mm"
+   },
+   "levelek": 21
+  },
+  "nevvel": {
+   "nev_csalad": "cim",
+   "nev_suly": "cim",
+   "nev_szin": "szin.alap.fold",
+   "allo": {
+    "nev_verzal_per_jel_magassag": 0.26,
+    "res_per_jel_magassag": 0.16,
+    "himzes_nev_suly": {
+     "$value": 500
+    }
+   }
+  },
+  "avatar": {}
+ },
+ "minta": {
+  "csempe_egyseg": 208,
+  "level_egyseg": 10.3,
+  "res_egyseg": 0.9,
+  "web_px_per_egyseg": {
+   "$value": 1.8,
+   "legkisebb": 1.4
+  },
+  "nyomat_mm_per_egyseg": {
+   "$value": 0.25,
+   "legkisebb": 0.167
+  },
+  "valtozatok": {
+   "kert-vilagos-finom": {
+    "marka": "kert",
+    "mod": "vilagos",
+    "fajta": "finom",
+    "alap": "szin.alap.papir",
+    "tinta": "szin.skala.zold.100"
+   },
+   "kert-vilagos-tinta": {
+    "marka": "kert",
+    "mod": "vilagos",
+    "fajta": "tinta",
+    "alap": "szin.alap.papir",
+    "tinta": "szin.marka.zold"
+   },
+   "muhely-vilagos-finom": {
+    "marka": "muhely",
+    "mod": "vilagos",
+    "fajta": "finom",
+    "alap": "szin.alap.papir",
+    "tinta": "szin.skala.barna.100"
+   },
+   "muhely-vilagos-tinta": {
+    "marka": "muhely",
+    "mod": "vilagos",
+    "fajta": "tinta",
+    "alap": "szin.alap.papir",
+    "tinta": "szin.marka.barna"
+   },
+   "muhely-sotet-finom": {
+    "marka": "muhely",
+    "mod": "sotet",
+    "fajta": "finom",
+    "alap": "szin.alap.gesztenye",
+    "tinta": "szin.skala.barna.800"
+   },
+   "muhely-sotet-tinta": {
+    "marka": "muhely",
+    "mod": "sotet",
+    "fajta": "tinta",
+    "alap": "szin.alap.gesztenye",
+    "tinta": "szin.marka.barna-vilagos"
+   }
+  }
+ },
+ "mozgas": {
+  "gorbe": {
+   "$value": "cubic-bezier(0.4,0,0.2,1)",
+   "$type": "cubicBezier"
+  },
+  "ido": {
+   "gyors": {
+    "$value": 200,
+    "egyseg": "ms"
+   },
+   "alap": {
+    "$value": 500,
+    "egyseg": "ms"
+   },
+   "lassu": {
+    "$value": 1380,
+    "egyseg": "ms"
+   }
+  },
+  "logoanimacio": {
+   "sorrend": "kozep",
+   "szel": {
+    "levelek_fok": 12,
+    "gallyak_jelmagassag_szazalek": 4.5,
+    "belso_arany": 0.5,
+    "lengesido_ms": 1260,
+    "csillapitas_ms": 650,
+    "atfutas_ms": 600,
+    "szoras": 0.16
+   },
+   "csuszas": {
+    "ido_ms": 1380,
+    "kezdo_meret": 1.4,
+    "szunet_ms": -280
+   },
+   "nev": {
+    "mod": "emel",
+    "ido_ms": 500,
+    "betunkent_ms": 15,
+    "elmozdulas_verzal_szazalek": 18,
+    "indulas_a_csuszashoz_szazalek": 45
+   },
+   "gorbe": "cubic-bezier(0.4,0,0.2,1)",
+   "teljes_ms": 3665,
+   "hasznalat": {
+    "hol": "a nyitóoldalon, látogatásonként egyszer; a fejlécben a logó áll",
+    "csokkentett_mozgas": "áll, animáció nélkül",
+    "hely": "a jel 1,4-szeres kezdő méretének helyét előre le kell foglalni",
+    "kicsi_jel": "nem mozog (egy alakzat)"
+   }
+  }
+ }
+}

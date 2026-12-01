@@ -1,0 +1,22 @@
+{
+  "sablon": "kesz-munka",
+  "marka": "kert",
+  "mezok": {
+    "felirat": "Kész munka",
+    "cim": "Frissen nyírt gyep.",
+    "hely": "Debrecen és környéke"
+  },
+  "kepek": [
+    {
+      "fajl": "kert-gyep.jpg",
+      "fokusz": "50% 55%"
+    }
+  ],
+  "kisero": {
+    "szoveg": "Frissen nyírt gyep.\n\nHa nálad is nyírni kell, hívj minket: +36 20 446 5640",
+    "hashtag": [
+      "#türkkert",
+      "#debrecen"
+    ]
+  }
+}

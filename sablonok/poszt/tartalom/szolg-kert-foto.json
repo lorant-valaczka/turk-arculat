@@ -1,0 +1,22 @@
+{
+  "sablon": "szolgaltatas",
+  "marka": "kert",
+  "mezok": {
+    "felirat": "Kertgondozás",
+    "cim": "Alkalmi munkák",
+    "tetelek": [
+      "Sövényvágás és metszés",
+      "Ágyásgondozás és gyomlálás",
+      "Mulcsolás",
+      "Lombgyűjtés"
+    ],
+    "hivas": "Hívj minket",
+    "telefon": "+36 20 446 5640"
+  },
+  "kepek": [
+    {
+      "fajl": "kert-pazsit.jpg",
+      "fokusz": "50% 60%"
+    }
+  ]
+}

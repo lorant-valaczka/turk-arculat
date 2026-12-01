@@ -1,0 +1,18 @@
+{
+  "$megj": "Szerkezetminta, jelképes árakkal; nem ajánlat.",
+  "marka": "kert", "minta": true,
+  "szam": "MINTA-2", "targy": "Sövényvágás",
+  "kelt": "2026-12-01", "ervenyes": "2026-12-31",
+  "megrendelo": {"nev": "Megrendelő neve", "cim": "Irányítószám, település, utca, házszám"},
+  "bevezeto": "Köszönjük a megkeresést. Ez az ajánlat a sövény visszavágásának ára, a nyesedék elszállításával.",
+  "tetelek": [
+    {"nev": "Sövényvágás", "leiras": "Ide kerül, mekkora és hol", "ar": 1000},
+    {"nev": "Zöldhulladék elszállítása", "leiras": "Ide kerül, mi tartozik bele", "ar": 2000},
+    {"nev": "Kiszállás", "ar": 500}
+  ],
+  "feltetelek": [
+    {"cim": "Az ár tartalmazza", "szoveg": "ide kerül, mi van benne."},
+    {"cim": "Nem tartalmazza", "szoveg": "ide kerül, mi nincs benne."},
+    {"cim": "Fizetés", "szoveg": "[TBD: Laci feltétele]"}
+  ]
+}

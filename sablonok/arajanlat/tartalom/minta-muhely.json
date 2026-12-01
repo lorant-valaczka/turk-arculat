@@ -1,0 +1,18 @@
+{
+  "$megj": "Szerkezetminta, jelképes árakkal; nem ajánlat.",
+  "marka": "muhely", "minta": true,
+  "szam": "MINTA-1", "targy": "Magaságyás, telepítéssel",
+  "kelt": "2026-12-01", "ervenyes": "2026-12-31",
+  "megrendelo": {"nev": "Megrendelő neve", "cim": "Irányítószám, település, utca, házszám"},
+  "bevezeto": "Köszönjük a megkeresést. Ez az ajánlat egy fa magaságyás elkészítésének és telepítésének ára. Elemei: láda, bélelés, helyszíni összeállítás.",
+  "tetelek": [
+    {"nev": "Faanyag", "leiras": "Ide kerül, milyen anyagból mennyi", "ar": 1000},
+    {"nev": "Munkadíj", "leiras": "Ide kerül, mi tartozik bele", "ar": 2000},
+    {"nev": "Szállítás", "ar": 500}
+  ],
+  "feltetelek": [
+    {"cim": "Az ár tartalmazza", "szoveg": "ide kerül, mi van benne."},
+    {"cim": "Nem tartalmazza", "szoveg": "ide kerül, mi nincs benne."},
+    {"cim": "Fizetés", "szoveg": "[TBD: Laci feltétele]"}
+  ]
+}

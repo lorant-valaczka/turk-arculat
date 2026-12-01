@@ -1,0 +1,20 @@
+{
+  "sablon": "elotte-kesz",
+  "marka": "muhely",
+  "mezok": {
+    "felirat": "Minta, nem poszt",
+    "cim": "Komposztáló pácolás előtt és után"
+  },
+  "kepek": [
+    {
+      "fajl": "muhely-5-16.jpg",
+      "fokusz": "50% 30%",
+      "alt": "Nyers fa komposztáló a kertben"
+    },
+    {
+      "fajl": "muhely-5-23.jpg",
+      "fokusz": "32% 50%",
+      "alt": "Ugyanaz a komposztáló lepácolva"
+    }
+  ]
+}
